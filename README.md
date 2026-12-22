@@ -1,4 +1,4 @@
-# 💜 Hi, I'm Laiba!
+# 💜 Hi, I'm Laiba Mahum!
 
 ### ✨ IT Student | Creative Designer | Aspiring Developer
 
